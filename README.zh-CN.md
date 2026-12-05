@@ -199,6 +199,7 @@
 - [Open Tag](https://github.com/fancyboi999/open-tag) - 把频道消息转为可认领、指派和转交的 Agent 任务，保留线程与执行背景；适合自托管评估。
 - [Open-Inspect](https://github.com/ColeMurray/background-agents) - 同事可在同一会话协作，通过 Slack、工单和 PR 交接任务并保留提交归属；仅适合可信单组织，不逐用户校验仓库访问权限。
 - [Optio](https://github.com/jonwiggins/optio) - 将 Jira/Linear 等任务分配给本机或集群代理并统一观测，支持工作区角色与 OAuth/OIDC。
+- [Orkas](https://orkas.ai/) - 在桌面项目中协调专职 Agent 完成调研与编程任务，沿用项目上下文，并将生成的文件交给团队复核。
 - [Paca](https://github.com/Paca-AI/paca) - 让人与 Agent 在同一 Scrum 看板和迭代中认领任务、维护需求与设计文档，结合成员角色和实时进展组织团队交付。
 - [Paperclip](https://github.com/paperclipai/paperclip) - 支持多个真人用户，按组织管理任务、审批、智能体角色和费用；保留执行记录便于负责人监督。
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - 通过 CLI、CI 或代码平台事件生成 PR 说明、审阅意见和修改建议；现为社区维护项目，区别于 Qodo 商业产品。

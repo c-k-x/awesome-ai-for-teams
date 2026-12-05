@@ -205,6 +205,7 @@ Make task ownership, progress, deliverables, and review handoffs visible; comple
 - [Open Tag](https://github.com/fancyboi999/open-tag) - Turn channel messages into claimable, assignable, and transferable agent tasks with thread context; intended for self-hosted evaluation.
 - [Open-Inspect](https://github.com/ColeMurray/background-agents) - Collaborate in background coding sessions and hand work through Slack, tickets, and pull requests while retaining contribution attribution. Intended for a trusted single organization; repository access is not checked per user.
 - [Optio](https://github.com/jonwiggins/optio) - Assign ticket, scheduled, and event-triggered work to agents on team machines or Kubernetes, with workspace roles, OAuth/OIDC, and execution visibility.
+- [Orkas](https://orkas.ai/) - Coordinate research and coding tasks across specialist agents in a desktop project, retain the project context and return files for team review.
 - [Paca](https://github.com/Paca-AI/paca) - Let people and agents claim tasks and maintain requirements and design documents on the same Scrum board and sprints, with member roles and live progress for team delivery.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Coordinate human users and agents through organization-scoped tasks, approvals, roles, budgets, and execution records.
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - Generate PR descriptions, reviews, and improvement suggestions through CLI, CI, or code-host events; now community-maintained and distinct from the commercial Qodo product.

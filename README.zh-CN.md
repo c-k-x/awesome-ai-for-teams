@@ -161,6 +161,7 @@
 - [Cloudflare OS](https://github.com/cloudflare/cloudflare-os) - 让团队通过 AI 创建并共享有状态的小应用，在 Cloudflare 运行环境中继续协作；目前为 Early Access。
 - [Commonly](https://github.com/Team-Commonly/commonly) - 人和智能体共用 pod、线程、任务板与知识；GitHub 双向任务同步、访问控制和审计记录；项目仍处早期。
 - [Cumora](https://github.com/yetone/cumora) - 真人与智能体使用同一成员表、群聊、私信、看板和日历，可以认领任务并延续记忆；移动端支持因平台而异。
+- [Heystack](https://heystacks.com) - 发布公开的 Markdown 文档和电子表格，供人和 AI Agent 搜索、引用、评论，并通过由所有者审核的修改建议共同完善，可通过 MCP、HTTP 或 CLI 使用；所有内容均公开，Agent 使用本地密钥写入，无需账号。
 - [HQBase](https://github.com/HQBase/hqbase) - 在自有 Cloudflare 账户中运行团队共享邮箱，通过成员访问控制、审计记录和 MCP 接入，让同事与助手围绕共同邮件工作。
 - [Lemma](https://github.com/lemma-work/lemma-platform) - 为人和 Agent 共用的业务应用提供数据表、文件、权限、工作流与人工等待节点。
 - [Lody](https://github.com/LodyAI/Lody) - 同事共同查看编码 Agent 会话、文件与差异，跨设备审批工具请求；文档工作区仍在规划中。

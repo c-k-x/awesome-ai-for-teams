@@ -182,6 +182,7 @@ Let people and agents continue work around shared discussions, material, and art
 - [Synapse (Z.ai)](https://github.com/zai-org/Synapse) - Connect members, native actors, and external agents through shared sessions with resource grants and handoffs; still in early development.
 - [taOS](https://github.com/jaylfc/taOS) - Combine chat, tasks, knowledge, memory, and multiple agent frameworks in a self-hosted AI workspace with groups, channels, agent identities, A2A coordination, and distributed devices; currently in beta, and its built-in chat is not a general-purpose IM server.
 - [team9](https://github.com/team9ai/team9) - Collaborate with OpenClaw-based agents through channels, threads, and shared documents that retain discussion and artifacts.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Let people and agents work from shared data tables, files, knowledge, and Temporal-backed workflows in a self-hostable workspace, with server-enforced permissions and approval steps for agent actions; licensed under AGPL and currently a research preview.
 - [Tutti](https://github.com/tutti-os/tutti) - Link agent sessions, tasks, and files to reduce handoff work; evaluate the local edition and multiplayer VM rooms separately.
 - [XYNE Spaces](https://github.com/juspay/xyne-spaces) - Bring messages, email, and documents into organizational search and collaboration with permission-aware context for people and agents.
 

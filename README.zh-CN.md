@@ -231,6 +231,7 @@
 - [Dust](https://dust.tt/) - 将公司资料和业务工具接到可共享的 Agent，让同事复用同一套问答与工作方法。
 - [Enhanciar](https://enhanciar.in/) - 跨已连接的 Slack、Gmail、Drive、Notion、Jira、Linear 和 GitHub 提问，每个回答附来源链接；起草的回复、工单和文档进入审批队列，经人确认后才执行；托管付费服务，需使用自己的模型 Key。
 - [Glean Independent Agents](https://www.glean.com/blog/introducing-independent-agents) - 结合连接的公司知识持续处理调查、反馈和跟进工作，并让负责人查看与审核结果。
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - 共享 15 种语言循证健康参考目录、5 个 `SKILL.md` 技能与 16 个核心（网页共 41 个）浏览器本地计算器（CC BY 4.0）；可选的免鉴权远程 MCP（`https://healthvietnam.com/mcp`）会将检索词与计算输入发送至 `healthvietnam.com`，请勿传入可识别个人身份的健康数据。
 - [LibreChat](https://github.com/danny-avila/LibreChat) - 在可自托管的聊天平台中统一使用多家模型，将带工具和文件检索的助手共享给指定成员与用户组。
 - [MaxKB](https://github.com/1Panel-dev/MaxKB) - 通过文档导入、知识检索和工作流构建内部问答助手，并嵌入已有业务系统供同事使用。
 - [Nexent](https://github.com/ModelEngine-Group/nexent) - 团队共用工具、技能和记忆，同时按租户与角色管理资源。

@@ -67,6 +67,7 @@
 
 统一多家模型的调用入口、路由和使用管理，或沿用云平台的模型服务。
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - 为团队提供一套可自托管、兼容 OpenAI 与 Anthropic 的模型接入网关，支持多上游密钥池故障转移、限流和预付用量计费。
 - [AIHelms](https://github.com/beizhu-1209/AIHelms) - 组织按人/部门/项目管理模型额度和技能审批；GPL 与商业许可并行，A2A 协作仍在规划中。
 - [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html) - 在 AWS 账户中接入托管基础模型与知识库，复用云平台的资源和访问管理。
 - [Bifrost](https://github.com/maximhq/bifrost) - 通过统一网关接入多家模型，集中配置备用路由、负载分配和调用日志；集群与部分治理能力属于企业版。

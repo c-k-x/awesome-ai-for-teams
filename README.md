@@ -73,6 +73,7 @@ Star this list to keep it handy for your next tool search, or [suggest a resourc
 
 Unify model access, routing, and usage management across providers, or use existing cloud model services.
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Give a team one self-hosted, OpenAI- and Anthropic-compatible gateway for shared model access, with key-pool failover, rate limits, and prepaid usage billing.
 - [AIHelms](https://github.com/beizhu-1209/AIHelms) - Manage model quotas, cost attribution, and skill approvals by person, department, and project. GPL and commercial licensing options; A2A collaboration remains planned.
 - [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html) - Access hosted foundation models and knowledge bases within AWS resource and access management.
 - [Bifrost](https://github.com/maximhq/bifrost) - Access multiple model providers through one gateway with fallbacks, load balancing, and request logs; clustering and some governance features require the enterprise edition.
